@@ -1,0 +1,3 @@
+PyQt5
+pyqtgraph
+paho-mqtt>=2.0
